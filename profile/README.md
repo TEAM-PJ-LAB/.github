@@ -31,6 +31,11 @@
 Run many AI coding agents on one codebase without them overwriting each other: symbol-level claims, edit / commit / merge enforcement, and every decision explained. Pre-release; to use it, email pj.southkorea@gmail.com.<br>
 여러 AI 코딩 에이전트가 하나의 코드베이스에서 서로의 작업을 덮어쓰지 않게 해주는 도구. 정식 출시 전이며, 사용을 원하시면 pj.southkorea@gmail.com으로 연락해 주세요.
 
+### Recognition
+
+**Finalist — HSK Chain Horizon Hackathon · Seoul (2026)**, hosted by HashKey Chain, with **[WonWay](https://team-pj-lab.github.io/hsk-horizon-hackathon-2026-wonway/)**: agent-to-agent KRW trade settlement with an AI FX desk on HSK Chain.<br>
+**HSK Chain Horizon Hackathon · Seoul 본선 진출 (2026)** — HashKey Chain 주최, 출품작 **WonWay**(HSK Chain 위 AI 환전 데스크로 에이전트 간 원화 무역 대금을 정산).
+
 ### Founders
 
 **Jung Woojin** · 정우진 — *Co-founder & CEO*<br>
@@ -39,7 +44,7 @@ Turns ideas into products — writing our product specs and building the first v
 
 **Park Bugeon** · 박부건 — *Co-founder & CTO*<br>
 Owns our code, architecture and security, and leads partnerships and investor relations. Currently in high school.<br>
-📮 [bagdoeon827@gmail.com](mailto:bagdoeon827@gmail.com)
+📮 [bugeon.pk@gmail.com](mailto:bugeon.pk@gmail.com)
 
 ### Contact
 
