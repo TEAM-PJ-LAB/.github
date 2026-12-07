@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://team-pj-lab.github.io"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://team-pj-lab.github.io/portwright-site/"><b>Portwright</b></a> &nbsp;·&nbsp;
   <a href="mailto:pj.southkorea@gmail.com"><b>Contact</b></a> &nbsp;·&nbsp;
   <a href="https://team-pj-lab.github.io/?lang=ko">한국어</a> &nbsp;·&nbsp;
   <a href="https://team-pj-lab.github.io/?lang=en">English</a>
@@ -25,7 +26,11 @@
 **Team PJ** is a software company started in 2026 by two student founders. Our goal: to turn new possibilities into reality with innovative technology, and to create real value for the world.<br>
 **Team PJ**는 2026년에 두 학생 창업자가 시작한 소프트웨어 회사입니다. 혁신적인 기술로 새로운 가능성을 현실로 만들고, 세상에 실질적인 가치를 창출하는 것이 목표입니다.
 
-### Product
+### Products
+
+**[Portwright](https://team-pj-lab.github.io/portwright-site/)**<br>
+Security backports for vendor BSP kernels. Portwright finds the CVE fixes a SoC vendor's Linux kernel is missing, ports each one to that kernel, checks that it applies and builds for the board, and writes the patches, a report and a VEX file. Pre-release; for a free gap report on your kernel, email pj.southkorea@gmail.com.<br>
+벤더 BSP 커널용 보안 백포트 도구. SoC 벤더 리눅스 커널에 빠진 CVE 수정을 찾아 그 커널에 맞게 옮기고, 보드 설정에서 적용되고 빌드되는지 확인한 뒤 패치와 보고서, VEX 파일을 만듭니다. 정식 출시 전이며, 커널 무료 진단을 원하시면 pj.southkorea@gmail.com으로 연락해 주세요.
 
 **[Interlock](https://github.com/TEAM-PJ-LAB/interlock-demo)**<br>
 Run many AI coding agents on one codebase without them overwriting each other: symbol-level claims, edit / commit / merge enforcement, and every decision explained. Pre-release; to use it, email pj.southkorea@gmail.com.<br>
